@@ -24,15 +24,19 @@
 
 ## How to test
 1. Start ms3
+
 Run `php -S localhost:9080`
 
 2. Start ms2
+
 Run `flask run`
 
 3. Start ms1
+
 Run `node ms1.js`
 
 4. Start gateway
+
 Run `node gateway.js`
 
 5. Open index.html
