@@ -1,5 +1,6 @@
 # Welcome to the neeraj-lad wiki!
 ## How to build
+---------------
 ### Database
 1. [Install](https://dev.mysql.com/downloads/workbench/) MySQL Workbench
 2. Run db-script.sql in Workbench
@@ -23,6 +24,7 @@
 3. Install request as `npm install request`
 
 ## How to test
+--------------
 1. Start ms3
 
 Run `php -S localhost:9080`
