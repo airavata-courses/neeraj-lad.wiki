@@ -5,8 +5,9 @@
 ## How to build
 ---------------
 ### Database
-1. [Install](https://dev.mysql.com/downloads/workbench/) MySQL Workbench
-2. Run db-script.sql in Workbench
+1. [Install](https://dev.mysql.com/downloads/workbench/) MySQL Workbench.
+2. Connect to the database as `Database > Connect to Database...` and enter your `username` and `password`.
+3. Run `db-script.sql` as `File > Run SQL Script`.
 
 ### Microservice3 (ms3.php)
 1. [Install](http://php.net/manual/en/install.php) PHP
