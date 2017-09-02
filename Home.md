@@ -1,4 +1,7 @@
 # Welcome to the neeraj-lad wiki!
+
+![System Architecture](https://github.com/airavata-courses/neeraj-lad/blob/asgn-1/images/system-architecture.png)
+
 ## How to build
 ---------------
 ### Database
