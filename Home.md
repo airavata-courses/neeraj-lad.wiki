@@ -2,6 +2,14 @@
 
 ![System Architecture](https://github.com/airavata-courses/neeraj-lad/blob/asgn-1/images/system-architecture.png)
 
+## My Development Environment
+-----------------------------
+OS: OS X El Capitan 10.11.6
+NodeJS: v6.11.0
+Python: 3.5.2
+PHP: 5.5.38
+MySQL: 14.14
+
 ## How to build
 ---------------
 ### Database
