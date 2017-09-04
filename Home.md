@@ -18,19 +18,19 @@
 
 ### Microservice3 (ms3.php)
 1. [Install](http://php.net/manual/en/install.php) PHP
-2. Add your MySQL credentials to ms3.php
+2. Add your MySQL credentials to `ms3/ms3.php`
 
 ### Microservice2 (ms2.py)
 1. [Install](http://flask.pocoo.org/docs/0.12/installation/) Flask
 2. Run `export FLASK_APP=ms2.py` inside `ms2`
 
 ### Microservice1(ms1.js)
-1. [Install](https://nodejs.org/en/) nodejs
+1. [Install](https://nodejs.org/en/) node
 2. Install restify as `npm install restify`
 3. Install request as `npm install request`
 
 ### Gateway (gateway.js)
-1. [Install](https://nodejs.org/en/) nodejs
+1. [Install](https://nodejs.org/en/) node
 2. Install restify as `npm install restify`
 3. Install request as `npm install request`
 
@@ -45,7 +45,7 @@ Run `php -S localhost:9080`
 Run `flask run`
 
 
-*Note to Ubuntu users*: If you haven't setup a symlink from `nodejs` to `node`, use `nodejs` in the following commands instead of `node`. If needed use `sudo` with the `node` commands as `sudo node` or `sudo nodejs`.
+*Note to Ubuntu users*: If you haven't setup a symlink from `nodejs` to `node`, use `nodejs` in the following commands instead of `node`. If needed use `sudo` with the commands as `sudo node` or `sudo nodejs`.
 
 3. Start ms1
 
