@@ -4,7 +4,7 @@
 
 ## My Development Environment
 -----------------------------
-- OS: OS X El Capitan 10.11.6
+- OS: El Capitan 10.11.6
 - NodeJS: v6.11.0
 - Python: 3.5.2
 - PHP: 5.5.38
@@ -13,9 +13,8 @@
 ## How to build
 ---------------
 ### Database
-1. [Install](https://dev.mysql.com/downloads/workbench/) MySQL Workbench.
-2. Connect to the database as `Database > Connect to Database...` and enter your `username` and `password`.
-3. Run `db-script.sql` as `File > Run SQL Script`.
+1. [Install](https://dev.mysql.com/doc/refman/5.7/en/installing.html) MySQL.
+2. [Run](https://dev.mysql.com/doc/refman/5.7/en/mysql-batch-commands.html) `db-script.sql` to setup the database.
 
 ### Microservice3 (ms3.php)
 1. [Install](http://php.net/manual/en/install.php) PHP
@@ -23,7 +22,7 @@
 
 ### Microservice2 (ms2.py)
 1. [Install](http://flask.pocoo.org/docs/0.12/installation/) Flask
-2. Run `export FLASK_APP=ms2.py`
+2. Run `export FLASK_APP=ms2.py` inside `ms2`
 
 ### Microservice1(ms1.js)
 1. [Install](https://nodejs.org/en/) nodejs
@@ -44,6 +43,10 @@ Run `php -S localhost:9080`
 2. Start ms2
 
 Run `flask run`
+
+
+*Note to Ubuntu users*
+*If you haven't setup a symlink from `nodejs` to `node`, use `nodejs` in the following commands instead of `node`. If needed use `sudo` with the `node` commands as `sudo node` or `sudo nodejs`.
 
 3. Start ms1
 
