@@ -45,8 +45,7 @@ Run `php -S localhost:9080`
 Run `flask run`
 
 
-*Note to Ubuntu users*
-*If you haven't setup a symlink from `nodejs` to `node`, use `nodejs` in the following commands instead of `node`. If needed use `sudo` with the `node` commands as `sudo node` or `sudo nodejs`.
+*Note to Ubuntu users*: If you haven't setup a symlink from `nodejs` to `node`, use `nodejs` in the following commands instead of `node`. If needed use `sudo` with the `node` commands as `sudo node` or `sudo nodejs`.
 
 3. Start ms1
 
