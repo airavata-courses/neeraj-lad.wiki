@@ -38,6 +38,7 @@
 
 ### RabbiMQ
 1. [Download & Install](https://www.rabbitmq.com/download.html) RabbitMQ
+2. [Install](https://getcomposer.org/doc/00-intro.md) Composer
 
 ### Microservice3 (ms3.php)
 1. [Install](http://php.net/manual/en/install.php) PHP
