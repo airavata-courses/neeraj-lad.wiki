@@ -20,6 +20,7 @@
 - Python: 3.5.2
 - PHP: 5.5.38
 - MySQL: 14.14
+- RabbiMQ: 3.6.11
 
 
 ## How to build
@@ -27,6 +28,9 @@
 ### Database
 1. [Install](https://dev.mysql.com/doc/refman/5.7/en/installing.html) MySQL.
 2. [Run](https://dev.mysql.com/doc/refman/5.7/en/mysql-batch-commands.html) `db-script.sql` to setup the database.
+
+### RabbiMQ
+1. [Download & Install](https://www.rabbitmq.com/download.html) RabbitMQ
 
 ### Microservice3 (ms3.php)
 1. [Install](http://php.net/manual/en/install.php) PHP
@@ -65,6 +69,10 @@ Run `node ms1.js`
 4. Start gateway
 
 Run `node gateway.js`
+
+5. Start RabbitMQ
+
+Run `sudo rabbitmq-server`. Drop `sudo` if on Windows.
 
 5. Open index.html
 
