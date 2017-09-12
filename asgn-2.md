@@ -1,5 +1,3 @@
-# asgn-2
-
 ## To Do
 --------
 - [ ] Add RabbitMQ Message Broker
