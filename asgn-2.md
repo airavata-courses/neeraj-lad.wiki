@@ -10,7 +10,7 @@
 ----------
 `asgn-2`
 
-- You can check the 'feature-*' branches to view features in progress.
+- You can check the `feature-*` branches to view features in progress.
 
 
 ## My Development Environment
