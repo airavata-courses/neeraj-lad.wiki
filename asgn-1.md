@@ -1,6 +1,6 @@
-# Welcome to the neeraj-lad wiki!
+# Welcome to the neeraj-lad asgn-1 wiki!
 
-![System Architecture](https://github.com/airavata-courses/neeraj-lad/blob/asgn-1/images/system-architecture-1.png)
+![System Architecture](https://github.com/airavata-courses/neeraj-lad/blob/asgn-1/images/system-architecture.png)
 
 ## About
 --------
