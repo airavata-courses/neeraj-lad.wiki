@@ -1,3 +1,7 @@
+# Welcome to the neeraj-lad asgn-2 wiki!
+
+![System Architecture](https://github.com/airavata-courses/neeraj-lad/blob/feature-addMsgBroker/images/system-architecture-2.png)
+
 ## To Do
 --------
 - [ ] Add RabbitMQ Message Broker
