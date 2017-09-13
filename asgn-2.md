@@ -4,10 +4,10 @@
 
 ## To Do
 --------
-- [ ] Add RabbitMQ Message Broker
-- [ ] Use Jenkins to deploy on Jetstream
-- [ ] Dockerize the Services
-- [ ] Re-deploy Services using Jenkins & Jetstream
+- [x] Add RabbitMQ Message Broker.
+- [ ] Use Jenkins to deploy on Jetstream.
+- [ ] Dockerize the Services.
+- [ ] Re-deploy Services using Jenkins & Jetstream.
 
 
 ## Branch
@@ -37,50 +37,51 @@
 2. [Run](https://dev.mysql.com/doc/refman/5.7/en/mysql-batch-commands.html) `db-script.sql` to setup the database.
 
 ### RabbiMQ
-1. [Download & Install](https://www.rabbitmq.com/download.html) RabbitMQ
-2. [Install](https://getcomposer.org/doc/00-intro.md) Composer
+1. [Download & Install](https://www.rabbitmq.com/download.html) RabbitMQ.
+2. [Install](https://getcomposer.org/doc/00-intro.md) Composer.
 
 ### Microservice3 (ms3.php)
-1. [Install](http://php.net/manual/en/install.php) PHP
-2. Add your MySQL credentials to `ms3/ms3.php`
+1. [Install](http://php.net/manual/en/install.php) PHP.
+2. Create a `config.ini` inside the `ms3` directory and add your MySQL credentials to it.
 
 ### Microservice2 (ms2.py)
 1. Install dependencies as 'pip install -r requirements.txt' inside `ms2` directory.
 
 ### Microservice1(ms1.js)
-1. [Install](https://nodejs.org/en/) node
+1. [Install](https://nodejs.org/en/) node.
 2. Install dependencies as `npm install` inside the `ms1` directory.
 
 ### Gateway (gateway.js)
-1. [Install](https://nodejs.org/en/) node
+1. [Install](https://nodejs.org/en/) node.
 2. Install dependencies as `npm install` inside the `gateway` directory.
 
 
 ## How to test
 --------------
 1. Start ms3
-
-Run `php -S localhost:9080`
+- Inside the `ms3` directory:
+- Run `composer install`.
+- Run `php ms3.php`.
 
 2. Start ms2
-- Run `python ms2.py`
+- Inside the `ms2` directory:
+- Run `python ms2.py`.
 
 
 *Note to Ubuntu users*: If you haven't setup a symlink from `nodejs` to `node`, use `nodejs` in the following commands instead of `node`. If needed use `sudo` with the commands as `sudo node` or `sudo nodejs`.
 
 3. Start ms1
-
-Run `node ms1.js`
+- Inside the `ms1` directory:
+- Run `node ms1.js`.
 
 4. Start gateway
-
-Run `node gateway.js`
+- Inside the `gateway` directory:
+- Run `node gateway.js`.
 
 5. Start RabbitMQ
+- Run `sudo rabbitmq-server`. Drop `sudo` if on Windows.
 
-Run `sudo rabbitmq-server`. Drop `sudo` if on Windows.
-
-5. Open index.html
+5. Open index.html.
 
 
 
