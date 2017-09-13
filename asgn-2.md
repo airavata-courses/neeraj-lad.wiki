@@ -53,7 +53,7 @@ dbname = 'sga-neeraj-lad-asgn1';
 ```
 
 ### Microservice2 (ms2.py)
-1. Install dependencies as 'pip install -r requirements.txt' inside `ms2` directory.
+1. Install dependencies as `pip install -r requirements.txt` inside `ms2` directory.
 
 ### Microservice1(ms1.js)
 1. [Install](https://nodejs.org/en/) node.
