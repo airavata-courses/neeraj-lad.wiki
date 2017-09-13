@@ -72,30 +72,30 @@ dbname = 'sga-neeraj-lad-asgn1';
 
 ## How to test
 --------------
-1. Start ms3
+1. Start RabbitMQ
+- Run `sudo rabbitmq-server`. Drop `sudo` if on Windows.
+
+2. Start ms3
 - Inside the `ms3` directory:
 - Run `composer install`.
 - Run `php ms3.php`.
 
-2. Start ms2
+3. Start ms2
 - Inside the `ms2` directory:
 - Run `python ms2.py`.
 *Note: If you are using Python 2.x see previous notes to how to setup a virtual environment and run this code on Python 3.x.
 
 *Note to Ubuntu users*: If you haven't setup a symlink from `nodejs` to `node`, use `nodejs` in the following commands instead of `node`. If needed use `sudo` with the commands as `sudo node` or `sudo nodejs`.
 
-3. Start ms1
+4. Start ms1
 - Inside the `ms1` directory:
 - Run `node ms1.js`.
 
-4. Start gateway
+5. Start gateway
 - Inside the `gateway` directory:
 - Run `node gateway.js`.
 
-5. Start RabbitMQ
-- Run `sudo rabbitmq-server`. Drop `sudo` if on Windows.
-
-5. Open index.html.
+6. Open index.html.
 
 
 
