@@ -45,8 +45,7 @@
 2. Add your MySQL credentials to `ms3/ms3.php`
 
 ### Microservice2 (ms2.py)
-1. [Install](http://flask.pocoo.org/docs/0.12/installation/) Flask
-2. Install dependencies as 'pip install -r requirements.txt' inside `ms2` directory.
+1. Install dependencies as 'pip install -r requirements.txt' inside `ms2` directory.
 
 ### Microservice1(ms1.js)
 1. [Install](https://nodejs.org/en/) node
@@ -64,8 +63,7 @@
 Run `php -S localhost:9080`
 
 2. Start ms2
-- Run `export FLASK_APP=ms2.py` inside `ms2`
-- Run `flask run`
+- Run `python ms2.py`
 
 
 *Note to Ubuntu users*: If you haven't setup a symlink from `nodejs` to `node`, use `nodejs` in the following commands instead of `node`. If needed use `sudo` with the commands as `sudo node` or `sudo nodejs`.
