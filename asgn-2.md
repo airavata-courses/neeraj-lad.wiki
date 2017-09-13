@@ -54,6 +54,11 @@ dbname = 'sga-neeraj-lad-asgn1';
 
 ### Microservice2 (ms2.py)
 1. Install dependencies as `pip install -r requirements.txt` inside `ms2` directory.
+* If you need Python 3.x to run this command you can setup a virtual environment with Python 3.x and setup the dependencies and run the services inside it.* 
+#### Setting up virtual environment. Use `sudo` if needed.
+- Run `pip install virtualenv`
+- `virtualenv venv`
+- `source venv/bin/activate`
 
 ### Microservice1(ms1.js)
 1. [Install](https://nodejs.org/en/) node.
@@ -74,7 +79,7 @@ dbname = 'sga-neeraj-lad-asgn1';
 2. Start ms2
 - Inside the `ms2` directory:
 - Run `python ms2.py`.
-
+*Note: If you are using Python 2.x see previous notes to how to setup a virtual environment and run this code on Python 3.x.
 
 *Note to Ubuntu users*: If you haven't setup a symlink from `nodejs` to `node`, use `nodejs` in the following commands instead of `node`. If needed use `sudo` with the commands as `sudo node` or `sudo nodejs`.
 
