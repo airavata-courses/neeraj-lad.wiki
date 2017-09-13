@@ -42,7 +42,15 @@
 
 ### Microservice3 (ms3.php)
 1. [Install](http://php.net/manual/en/install.php) PHP.
-2. Create a `config.ini` inside the `ms3` directory and add your MySQL credentials to it.
+2. Create a `config.ini` inside the `ms3` directory and add your MySQL credentials to it. 
+   - Template for `config.ini`
+```
+[database]
+servername = '127.0.0.1';
+username = '<your_mysql_username>';
+password = '<your_mysql_password>';
+dbname = 'sga-neeraj-lad-asgn1';
+```
 
 ### Microservice2 (ms2.py)
 1. Install dependencies as 'pip install -r requirements.txt' inside `ms2` directory.
