@@ -16,6 +16,8 @@
 
 - You can check the `feature-*` branches to view features in progress.
 
+- To switch branches from the default `master` branch:
+`git checkout <branch_name>`
 
 ## My Development Environment
 -----------------------------
