@@ -54,7 +54,7 @@ dbname = 'sga-neeraj-lad-asgn1';
 
 ### Microservice2 (ms2.py)
 1. Install dependencies as `pip install -r requirements.txt` inside `ms2` directory.
-* If you need Python 3.x to run this command you can setup a virtual environment with Python 3.x and setup the dependencies and run the services inside it.* 
+*If you need Python 3.x to run this command you can setup a virtual environment with Python 3.x and setup the dependencies and run the services inside it.* 
 #### Setting up virtual environment. Use `sudo` if needed.
 - Run `pip install virtualenv`
 - `virtualenv venv`
