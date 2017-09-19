@@ -56,7 +56,7 @@ where `<nw>` is any name of your choice for this network.
 - Run `docker run --network <nw> neerajlad/sga:ms1`
 
 5. Start gateway
-- Run `docker run --network <nw> neerajlad/sga:gw`
+- Run `docker run --network <nw> --p 7060:7060 neerajlad/sga:gw`
 
 6. Open index.html.
 
