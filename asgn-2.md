@@ -5,8 +5,8 @@
 ## To Do
 --------
 - [x] Add RabbitMQ Message Broker.
+- [x] Dockerize individual services
 - [ ] Use Jenkins to deploy on Jetstream.
-- [ ] Dockerize the Services.
 - [ ] Re-deploy Services using Jenkins & Jetstream.
 
 
@@ -34,68 +34,29 @@
 
 ## How to build
 ---------------
-### Database
-1. [Install](https://dev.mysql.com/doc/refman/5.7/en/installing.html) MySQL.
-2. [Run](https://dev.mysql.com/doc/refman/5.7/en/mysql-batch-commands.html) `db-script.sql` to setup the database.
-
-### RabbiMQ
-1. [Download & Install](https://www.rabbitmq.com/download.html) RabbitMQ.
-2. [Install](https://getcomposer.org/doc/00-intro.md) Composer.
-
-### Microservice3 (ms3.php)
-1. [Install](http://php.net/manual/en/install.php) PHP.
-2. Create a `config.ini` inside the `ms3` directory and add your MySQL credentials to it. 
-   - Template for `config.ini`
-```
-[database]
-servername = '127.0.0.1';
-username = '<your_mysql_username>';
-password = '<your_mysql_password>';
-dbname = 'sga-neeraj-lad-asgn1';
-```
-
-### Microservice2 (ms2.py)
-1. Install dependencies as `pip install -r requirements.txt` inside `ms2` directory.
-
-*If you need Python 3.x to run this command you can setup a virtual environment with Python 3.x and setup the dependencies and run the services inside it.* 
-#### Setting up virtual environment. Use `sudo` if needed.
-- Run `pip install virtualenv`
-- `virtualenv venv`
-- `source venv/bin/activate`
-
-### Microservice1(ms1.js)
-1. [Install](https://nodejs.org/en/) node.
-2. Install dependencies as `npm install` inside the `ms1` directory.
-
-### Gateway (gateway.js)
-1. [Install](https://nodejs.org/en/) node.
-2. Install dependencies as `npm install` inside the `gateway` directory.
-
+### Docker
+1. [Download & Install](https://docs.docker.com/engine/installation/) Docker.
 
 ## How to test
 --------------
+1. Create your own network on Docker
+- Run `docker network create <nw>`
+where `<nw>` is any name of your choice for this network.
+
 1. Start RabbitMQ
-- Run `sudo rabbitmq-server`. Drop `sudo` if on Windows.
+- Run `docker run --network <nw> --name rabbitmq rabbitmq`
 
 2. Start ms3
-- Inside the `ms3` directory:
-- Run `composer install`.
-- Run `php ms3.php`.
+- Run `docker run --network <nw> neerajlad/sga:ms3`
 
 3. Start ms2
-- Inside the `ms2` directory:
-- Run `python ms2.py`.
-*Note: If you are using Python 2.x see previous notes to how to setup a virtual environment and run this code on Python 3.x.
-
-*Note to Ubuntu users*: If you haven't setup a symlink from `nodejs` to `node`, use `nodejs` in the following commands instead of `node`. If needed use `sudo` with the commands as `sudo node` or `sudo nodejs`.
+- Run `docker run --network <nw> neerajlad/sga:ms2`
 
 4. Start ms1
-- Inside the `ms1` directory:
-- Run `node ms1.js`.
+- Run `docker run --network <nw> neerajlad/sga:ms1`
 
 5. Start gateway
-- Inside the `gateway` directory:
-- Run `node gateway.js`.
+- Run `docker run --network <nw> neerajlad/sga:gw`
 
 6. Open index.html.
 
