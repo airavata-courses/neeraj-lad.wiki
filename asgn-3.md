@@ -5,7 +5,7 @@ Link: https://issues.apache.org/jira/browse/AIRAVATA-2525
 Add Job Status to PGA Experiment Statistics Dashboard
 
 # Work done
--[x] Setting up the local environment
--[ ] Add the code logic
--[ ] Push changes to fork
--[ ] Pull request to dev branch
+- [x] Setting up the local environment
+- [ ] Add the code logic
+- [ ] Push changes to fork
+- [ ] Pull request to dev branch
