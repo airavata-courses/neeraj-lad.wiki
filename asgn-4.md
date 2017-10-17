@@ -1,6 +1,6 @@
 ## Documentation
 ### Jira: 
-`https://issues.apache.org/jira/browse/AIRAVATA-2561`
+https://issues.apache.org/jira/browse/AIRAVATA-2561
 
 ### Pull request: 
 `https://github.com/apache/airavata-php-gateway/pull/74`
