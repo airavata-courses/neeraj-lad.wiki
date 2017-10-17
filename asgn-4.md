@@ -3,10 +3,10 @@
 https://issues.apache.org/jira/browse/AIRAVATA-2561
 
 ### Pull request: 
-`https://github.com/apache/airavata-php-gateway/pull/74`
+https://github.com/apache/airavata-php-gateway/pull/74
 
 ### Git repo: 
-`https://github.com/neeraj-lad/airavata-php-gateway`
+https://github.com/neeraj-lad/airavata-php-gateway
 #### Branch: flexi-exp-summary-view
 
 ## Setup
