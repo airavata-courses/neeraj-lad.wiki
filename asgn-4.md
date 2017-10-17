@@ -1,9 +1,10 @@
-## Jira: https://issues.apache.org/jira/browse/AIRAVATA-2561
+## Documentation
+### Jira: https://issues.apache.org/jira/browse/AIRAVATA-2561
 
-## Pull request: https://github.com/apache/airavata-php-gateway/pull/74
+### Pull request: https://github.com/apache/airavata-php-gateway/pull/74
 
-## Git repo: https://github.com/neeraj-lad/airavata-php-gateway
-### Branch: flexi-exp-summary-view
+### Git repo: https://github.com/neeraj-lad/airavata-php-gateway
+#### Branch: flexi-exp-summary-view
 
 ## Setup
 
