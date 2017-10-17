@@ -7,7 +7,7 @@ https://github.com/apache/airavata-php-gateway/pull/74
 
 ### Git repo: 
 https://github.com/neeraj-lad/airavata-php-gateway
-#### Branch: flexi-exp-summary-view
+#### Branch: `flexi-exp-summary-view`
 
 ## Setup
 
