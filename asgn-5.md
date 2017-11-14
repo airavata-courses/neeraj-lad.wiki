@@ -46,4 +46,4 @@ https://github.com/neeraj-lad/airavata-php-gateway
 
 - The checkbox state is lost if the user clears their cookies.
 
-[Screenshot](https://user-images.githubusercontent.com/16287470/31645812-1902e532-b2cc-11e7-9b9f-a71a2d08a1b2.png)
+![Screenshot of Experiment Summary Table with Flexible Views](https://user-images.githubusercontent.com/16287470/31645812-1902e532-b2cc-11e7-9b9f-a71a2d08a1b2.png)
