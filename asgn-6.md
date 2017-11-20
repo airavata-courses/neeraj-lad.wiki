@@ -32,15 +32,15 @@ https://github.com/neeraj-lad/airavata-php-gateway
 ```
 - The PGA should be running at `localhost:8080` now.
 
-- Log into PGA
+- Log into PGA.
 
-- Go to `Experiment Statistics`
+- Go to `Experiment Statistics`.
 
-- Select a range which has some experiment data. Example: 1/12/2017 to 11/12/2017 and `Get Statistics` for them
+- Select a range which has some experiment data. Example: 1/12/2017 to 11/12/2017 and `Get Statistics` for them.
 
-- Select experiment which you wish to view the details of
+- Select experiment which you wish to view the details of.
 
-- You should be able to filter the `Experiment Summary Table` using the checkboxes on top
+- You should be able to filter the `Experiment Summary Table` using the checkboxes on top.
 
 - The state of the checkboxes (and consequently the table filtering) persists even if the user logs out. 
 
