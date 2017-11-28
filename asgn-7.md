@@ -40,7 +40,7 @@ https://github.com/neeraj-lad/airavata-php-gateway
 
 - You should now an `Email Verified` column in the `Users` table.
 
-![Screenshot of 'Users' table with 'Email Verified' column](https://user-images.githubusercontent.com/16287470/32970279-57f85af8-cbb6-11e7-9a10-b50789324fdc.pn)
+![Screenshot of 'Users' table with 'Email Verified' column](https://user-images.githubusercontent.com/16287470/32970279-57f85af8-cbb6-11e7-9a10-b50789324fdc.png)
 
 ---
 
