@@ -32,6 +32,8 @@ https://github.com/neeraj-lad/airavata-php-gateway
 ```
 - The PGA should be running at `localhost:8080` now.
 
+## Testing Instructions
+
 - Log into PGA.
 
 - Go to `Admin Dashboard`.
