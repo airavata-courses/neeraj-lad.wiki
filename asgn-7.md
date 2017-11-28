@@ -1,0 +1,58 @@
+## Documentation
+### Jira: 
+https://issues.apache.org/jira/browse/AIRAVATA-2571
+
+### Pull request: 
+https://github.com/apache/airavata-php-gateway/pull/80
+
+### Git repo: 
+https://github.com/neeraj-lad/airavata-php-gateway
+#### Branch: `AIRAVATA-2571`
+
+## Setup
+
+- [Install](https://cwiki.apache.org/confluence/display/AIRAVATA/Tutorial+02+-+Locally+installed+PGA+with+Hosted+Airavata#Tutorial02-LocallyinstalledPGAwithHostedAiravata-InstallingPGAonCentOS) PGA locally.
+
+- Clone my fork of airavata-php-gateway repo locally
+`git clone https://github.com/neeraj-lad/airavata-php-gateway` 
+
+- Switch to the 'flexi-exp-summary-view' branch
+`git checkout flexi-exp-summary-view`
+
+- Point the DocumentRoot and Directory to the `public` directory of your locally clone git repo inside `httpd-pga.conf` as:
+```
+<VirtualHost *:8080>
+     DocumentRoot <link-to-airavata-php-gateway>/public
+     <Directory "<link-to-airavata-php-gateway>/public">
+       DirectoryIndex index.php
+       AllowOverride All
+       Require all granted
+     </Directory>
+</VirtualHost>
+```
+- The PGA should be running at `localhost:8080` now.
+
+- Log into PGA.
+
+- Go to `Admin Dashboard`.
+
+- Go to `Manage User Access`.
+
+- You should now an `Email Verified` column in the `Users` table.
+
+![Screenshot of 'Users' table with 'Email Verified' column](https://user-images.githubusercontent.com/16287470/32970279-57f85af8-cbb6-11e7-9a10-b50789324fdc.pn)
+
+---
+
+### Jira: 
+https://issues.apache.org/jira/browse/AIRAVATA-2595
+
+### Pull request: 
+
+
+### Git repo: 
+https://github.com/neeraj-lad/airavata-php-gateway
+#### Branch: `AIRAVATA-2595`
+
+### Status:
+Waiting for updates from Marcus regards to making EXPERIMENT_ID a searchable field.
