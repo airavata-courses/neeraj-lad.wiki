@@ -5,8 +5,7 @@ Link: https://issues.apache.org/jira/browse/AIRAVATA-2525
 
 ### Git Repo:
 https://github.com/neeraj-lad/airavata-php-gateway
-### Branch
-job-status-integration
+#### Branch: `job-status-integration`
 
 ## Setup
 
@@ -14,9 +13,6 @@ job-status-integration
 
 - Clone my fork of airavata-php-gateway repo locally.
 `git clone https://github.com/neeraj-lad/airavata-php-gateway` 
-
-- Switch to the 'flexi-exp-summary-view' branch.
-`git checkout flexi-exp-summary-view`
 
 - Point the DocumentRoot and Directory to the `public` directory of your locally clone git repo inside `httpd-pga.conf` as:
 ```
@@ -31,11 +27,18 @@ job-status-integration
 ```
 - The PGA should be running at `localhost:8080` now.
 
-### Work done
-- [x] Setting up the local environment
-- [ ] Add the code logic
-- [ ] Push changes to fork
-- [ ] Pull request to dev branch
+- Switch to the 'job-status-integration' branch.
+`git checkout job-status-integration`
+
+### Testing Instructions
+
+- Log into PGA.
+
+- Go to `Experiment Statistics`.
+
+- Select a range which has some experiment data. Example: 1/12/2017 to 11/12/2017 and `Get Statistics` for them.
+
+- You should now see Job Status as an additional column in the Experiment Sa
 
 ---
 
@@ -53,26 +56,7 @@ https://github.com/neeraj-lad/airavata-php-gateway
 
 ## Setup
 
-- [Install](https://cwiki.apache.org/confluence/display/AIRAVATA/Tutorial+02+-+Locally+installed+PGA+with+Hosted+Airavata#Tutorial02-LocallyinstalledPGAwithHostedAiravata-InstallingPGAonCentOS) PGA locally.
-
-- Clone my fork of airavata-php-gateway repo locally.
-`git clone https://github.com/neeraj-lad/airavata-php-gateway` 
-
-- Switch to the 'flexi-exp-summary-view' branch.
-`git checkout flexi-exp-summary-view`
-
-- Point the DocumentRoot and Directory to the `public` directory of your locally clone git repo inside `httpd-pga.conf` as:
-```
-<VirtualHost *:8080>
-     DocumentRoot <link-to-airavata-php-gateway>/public
-     <Directory "<link-to-airavata-php-gateway>/public">
-       DirectoryIndex index.php
-       AllowOverride All
-       Require all granted
-     </Directory>
-</VirtualHost>
-```
-- The PGA should be running at `localhost:8080` now.
+- See above.
 
 ## Testing Instructions:
 
