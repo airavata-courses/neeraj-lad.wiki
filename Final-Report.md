@@ -43,10 +43,10 @@ Emails sent by Airavata were not reaching the users.
 
 ### Solutions:
 I did two things in this task:
-1. Make sure users enter the correct emails:
+**1. Make sure users enter the correct emails:**
 I modified the `Create New Test Drive Account` page to add another input box `Email (again)` and add validation code to make sure `Email` and `Email (again)` fields match. So the users need to enter their email address twice. If there is a mis-match, the user needs to fill the form again. I had to make these changes in `create.blade.php`.
 
-2. Use the first and last name of the user while sending mail:
+**2. Use the first and last name of the user while sending mail:**
 If while sending the emails via PHPMailer() only the email address is user, there is a probability that Email service providers like GMail or Yahoo Mail might mark those mails as spam. To reduce the likelihood of this, we can add first name and last name along with the email. I had to make changes in `EmailUtilities.php` so that first and last name were sent along with the email addresses, whenever a mail needed to be sent.
 
 ![Screenshot of new 'Create New Test Drive Account' page](https://user-images.githubusercontent.com/16287470/32920762-9379c2e2-caf8-11e7-829c-167b038d1806.png)
@@ -68,9 +68,9 @@ Sudhakar wanted a way to view the `Experiment Summary` table in a flexible manne
 
 ### Solution:
 To store the user preferences persistently, there were the following choices:
-1. Store them in the Registry. This enables us to use the same preferences on all platforms which is attractive to the user. Since the user preferences are not stored currently in any manner, this would require significant work with the Registry. It is debatable if simple user preferences like this are critical enough to store in the Registry.
-2. Create a Microservice which has its own database for user preferences. All platforms being able to access this microservice to get the user preferences is a big plus here. This also gives uniform interface across all platforms like the first approach. This can be branched off into a considerable project which stores more user preferences and uses them to do other things like draw insights, pre-populate settings for users, etc.
-3. Store the preferences in Session object. This does not require significant changes on the backend to perform small UI changes like this. The disadvantage being info is lost when the session expires and the user would need to set preferences on different platforms locally.
+**1. Store them in the Registry:** This enables us to use the same preferences on all platforms which is attractive to the user. Since the user preferences are not stored currently in any manner, this would require significant work with the Registry. It is debatable if simple user preferences like this are critical enough to store in the Registry.
+**2. Create a Microservice which has its own database for user preferences:** All platforms being able to access this microservice to get the user preferences is a big plus here. This also gives uniform interface across all platforms like the first approach. This can be branched off into a considerable project which stores more user preferences and uses them to do other things like draw insights, pre-populate settings for users, etc.
+**3. Store the preferences in Session object:** This does not require significant changes on the backend to perform small UI changes like this. The disadvantage being info is lost when the session expires and the user would need to set preferences on different platforms locally.
 
 I decided to go ahead with the third approach. I used HTML localStorage to store the view state of the checkboxes. Now the user does not have to un-select the checkboxes repeatedly every time they view the `Experiment Summary`.
 
