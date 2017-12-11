@@ -13,10 +13,10 @@ https://github.com/neeraj-lad/airavata-php-gateway
 
 - [Install](https://cwiki.apache.org/confluence/display/AIRAVATA/Tutorial+02+-+Locally+installed+PGA+with+Hosted+Airavata#Tutorial02-LocallyinstalledPGAwithHostedAiravata-InstallingPGAonCentOS) PGA locally.
 
-- Clone my fork of airavata-php-gateway repo locally
+- Clone my fork of airavata-php-gateway repo locally.
 `git clone https://github.com/neeraj-lad/airavata-php-gateway` 
 
-- Switch to the 'flexi-exp-summary-view' branch
+- Switch to the 'flexi-exp-summary-view' branch.
 `git checkout flexi-exp-summary-view`
 
 - Point the DocumentRoot and Directory to the `public` directory of your locally clone git repo inside `httpd-pga.conf` as:
