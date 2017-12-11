@@ -9,6 +9,7 @@ An Airavata Experiment is made up of a number of jobs. An experiment which is ma
 
 ### Solution: 
 I needed to modify the `experiment-container.blade.php` to show the additional `Job status` information which was retrieved from code modification in the Backend by Sachin.
+
 ---
 
 ## Assignment 4
