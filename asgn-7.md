@@ -16,8 +16,8 @@ https://github.com/neeraj-lad/airavata-php-gateway
 - Clone my fork of airavata-php-gateway repo locally
 `git clone https://github.com/neeraj-lad/airavata-php-gateway` 
 
-- Switch to the 'flexi-exp-summary-view' branch
-`git checkout flexi-exp-summary-view`
+- Switch to the 'AIRAVATA-2571' branch
+`git checkout AIRAVATA-2571`
 
 - Point the DocumentRoot and Directory to the `public` directory of your locally clone git repo inside `httpd-pga.conf` as:
 ```
@@ -30,7 +30,7 @@ https://github.com/neeraj-lad/airavata-php-gateway
      </Directory>
 </VirtualHost>
 ```
-- The PGA should be running at `localhost:8080` now.
+- The PGA should be running at `localhost:8080` now
 
 ## Testing Instructions
 
@@ -58,3 +58,25 @@ https://github.com/neeraj-lad/airavata-php-gateway
 
 ### Status:
 Waiting for updates from Marcus regards to making EXPERIMENT_ID a searchable field.
+
+## Setup:
+Setup Airavata PGA as per the above instructions.
+
+- Switch to `AIRAVATA-2595` branch
+`git checkout AIRAVATA-2595`
+
+## Testing Instructions
+
+- Log into PGA.
+
+- Go to `Admin Dashboard`.
+
+- Go to `Experiment Statistics`.
+
+- In the `Enter Experiment Name to View Summary` enter an experiment substring.
+
+- You should see the relevant experiment below.
+
+![Screenshot of successful search with Experiment Name substring](https://image.ibb.co/c8dTsw/Screen_Shot_2017_12_11_at_14_05_08.png)
+
+ 
