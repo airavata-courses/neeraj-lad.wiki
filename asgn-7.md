@@ -56,9 +56,6 @@ https://issues.apache.org/jira/browse/AIRAVATA-2595
 https://github.com/neeraj-lad/airavata-php-gateway
 #### Branch: `AIRAVATA-2595`
 
-### Status:
-Waiting for updates from Marcus regards to making EXPERIMENT_ID a searchable field.
-
 ## Setup:
 Setup Airavata PGA as per the above instructions.
 
