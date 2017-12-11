@@ -1,6 +1,7 @@
 ## Assignment 3
 
-### Jira: https://issues.apache.org/jira/browse/AIRAVATA-2525
+### Jira: 
+https://issues.apache.org/jira/browse/AIRAVATA-2525
 #### Branch: `job-status-integration`
 
 
