@@ -104,6 +104,8 @@ I modified `Keycloak.php` to return `emailVerified` information along with other
 
 ### Jira: 
 https://issues.apache.org/jira/browse/AIRAVATA-2595
+### Dev List:
+
 ### Pull request: 
 #### Branch: `AIRAVATA-2595`
 
@@ -114,3 +116,10 @@ Sudhakar wanted to search experiments using `Experiment ID` substring in the `Ex
 After talking with Marcus, we decided to implement the search using `Experiment Name` since there is already support for search experiments using `Experiment Name` substring. I added another function `getExperimentByNameSubstring()` inside `AdminController.php` which makes a call to `get_expsearch_results_with_pagination()` and then makes a view using `experiment-container.blade.php`. `getExperimentByNameSubstring()` is called from `manage-experiments.blade.php`.
 
 ![Screenshot of successful search with Experiment Name substring](https://image.ibb.co/c8dTsw/Screen_Shot_2017_12_11_at_14_05_08.png)
+
+---
+
+### Dev List:
+https://www.mail-archive.com/dev@airavata.apache.org/msg11780.html 
+https://www.mail-archive.com/dev@airavata.apache.org/msg11680.html 
+https://www.mail-archive.com/dev@airavata.apache.org/msg11672.html
