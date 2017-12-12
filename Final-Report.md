@@ -120,6 +120,8 @@ After talking with Marcus, we decided to implement the search using `Experiment 
 ---
 
 ### Dev List:
-https://www.mail-archive.com/dev@airavata.apache.org/msg11780.html 
-https://www.mail-archive.com/dev@airavata.apache.org/msg11680.html 
+https://www.mail-archive.com/dev@airavata.apache.org/msg11780.html
+
+https://www.mail-archive.com/dev@airavata.apache.org/msg11680.html
+
 https://www.mail-archive.com/dev@airavata.apache.org/msg11672.html
