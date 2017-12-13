@@ -50,7 +50,7 @@ https://github.com/neeraj-lad/airavata-php-gateway
 https://issues.apache.org/jira/browse/AIRAVATA-2595
 
 ### Pull request: 
-
+This issue has been shelved for now. See [this](https://issues.apache.org/jira/browse/AIRAVATA-2595?focusedCommentId=16290029&page=com.atlassian.jira.plugin.system.issuetabpanels:comment-tabpanel#comment-16290029) comment by Marcus.
 
 ### Git repo: 
 https://github.com/neeraj-lad/airavata-php-gateway
