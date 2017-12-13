@@ -106,7 +106,7 @@ I modified `Keycloak.php` to return `emailVerified` information along with other
 https://issues.apache.org/jira/browse/AIRAVATA-2595
 ### Dev List:
 
-### Pull request: 
+### Pull request: This issue has been shelved for now. See [this](https://issues.apache.org/jira/browse/AIRAVATA-2595?focusedCommentId=16290029&page=com.atlassian.jira.plugin.system.issuetabpanels:comment-tabpanel#comment-16290029) comment by Marcus.
 #### Branch: `AIRAVATA-2595`
 
 ### Problem Statement:
